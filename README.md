@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Saeed Bark. Animated banner with a 3D phone showing a sales chart, a chat bubble and a list" />
+  <img src="assets/header.svg" width="100%" alt="Saeed Bark. Animated banner with a 3D phone and technology icons orbiting it" />
 </p>
 
 <p align="center"><strong>Flutter Developer | AI Integration & ERP Systems</strong></p>
@@ -22,28 +22,28 @@ Open to remote full-time, part-time and freelance work (UTC+0)
 
 ## Featured Projects
 
-### Mouyassir ERP
+<h3><a href="https://play.google.com/store/apps/details?id=com.softwaresavants.mouyassir"><img src="assets/mouyassir.svg" width="100%" alt="Mouyassir ERP: animated 3D blocks for the ERP modules" /></a></h3>
 
 A mobile ERP with 20+ modules, including Sales, POS, Inventory, Payments, Accounting and Reports.
 
 **Stack:** Flutter, Riverpod, ERPNext/Frappe, Supabase, Firebase<br>
 **Links:** [Google Play](https://play.google.com/store/apps/details?id=com.softwaresavants.mouyassir) · [App Store](https://apps.apple.com/mr/app/mouyassir/id6759734497)
 
-### Hadrami AI
+<h3><a href="https://hadrami-ai-lr7j.vercel.app/"><img src="assets/hadrami.svg" width="100%" alt="Hadrami AI: a 3D card flipping from a Hadrami word to its Standard Arabic meaning" /></a></h3>
 
 A dictionary, translator and assistant for Hadrami Arabic, with answers grounded in a lexicon through RAG.
 
 **Stack:** Flutter, FastAPI, Gemini API, RAG<br>
 **Links:** [Live demo](https://hadrami-ai-lr7j.vercel.app/)
 
-### Moosyl Flutter SDK
+<h3><a href="https://pub.dev/packages/moosyl_flutter"><img src="assets/moosyl.svg" width="100%" alt="Moosyl Flutter SDK: a 3D payment card with a check mark" /></a></h3>
 
 An open-source package that adds Bankily, Sedad and Masrivi payments in Mauritania to Flutter apps.
 
 **Stack:** Flutter, Dart<br>
 **Links:** [pub.dev](https://pub.dev/packages/moosyl_flutter)
 
-### Montaji
+<h3><a href="https://github.com/saeedbark/montaji"><img src="assets/montaji.svg" width="100%" alt="Montaji: a 3D video frame above an editing timeline" /></a></h3>
 
 An Arabic-first video editor that runs in the browser, with an MCP server that gives AI agents 30+ editing tools.
 
@@ -59,6 +59,10 @@ An Arabic-first video editor that runs in the browser, with an MCP server that g
 - Based in Nouakchott, Mauritania. I speak Arabic (native), English and French
 
 ## Tech Stack
+
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Technology icons rotating in a 3D ring" />
+</p>
 
 **Mobile**
 
@@ -108,19 +112,4 @@ An Arabic-first video editor that runs in the browser, with an MCP server that g
   <img src="https://img.shields.io/badge/Git-0E5A8A?style=flat-square" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-0E5A8A?style=flat-square" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Docker-0E5A8A?style=flat-square" alt="Docker" />
-</p>
-
-## Contribution Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saeedbark/saeedBark/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/saeedbark/saeedBark/output/github-contribution-grid-snake.svg" alt="Animated snake moving across Saeed Bark's GitHub contribution graph for the past year" />
-  </picture>
-</p>
-
-## Achievements
-
-<p align="center">
-  <img src="assets/trophies.svg" alt="GitHub trophies for commits, pull requests, repositories, languages and account age" />
 </p>

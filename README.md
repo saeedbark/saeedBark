@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-Master's Degree in Software Engineering · 3+ years building production Flutter apps<br>
+Master's Degree in Computer Science · 3+ years building production Flutter apps<br>
 Shipped 4 apps to Google Play & the App Store · Flutter + AI integration + Supabase 🚀
 </p>
 
@@ -30,7 +30,7 @@ Shipped 4 apps to Google Play & the App Store · Flutter + AI integration + Supa
 - 📦 ERP & backend: ERPNext / Frappe, FastAPI, Node.js, Firebase
 - 🌐 Web: Next.js, React, Expo, Turborepo
 - 🚢 CI/CD with GitHub Actions: builds, tests and store releases
-- 🎓 M.Sc. Software Engineering, University of Nouakchott
+- 🎓 Master's Degree in Computer Science, University of Nouakchott
 
 <br clear="right"/>
 

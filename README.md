@@ -45,7 +45,7 @@ An open-source package that adds Bankily, Sedad and Masrivi payments in Mauritan
 
 <h3><a href="https://github.com/saeedbark/montaji"><img src="assets/montaji.svg" width="100%" alt="Montaji: a 3D video frame above an editing timeline" /></a></h3>
 
-An Arabic-first video editor that runs in the browser, with an MCP server that gives AI agents 30+ editing tools.
+An Arabic-first video editor that runs in the browser, with an MCP server that lets AI agents edit videos. My idea, product direction and testing; the code and design were built with Claude Code.
 
 **Stack:** JavaScript, Node.js, MCP<br>
 **Links:** [GitHub](https://github.com/saeedbark/montaji)

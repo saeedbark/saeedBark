@@ -118,3 +118,9 @@ An Arabic-first video editor that runs in the browser, with an MCP server that g
     <img src="https://raw.githubusercontent.com/saeedbark/saeedBark/output/github-contribution-grid-snake.svg" alt="Animated snake moving across Saeed Bark's GitHub contribution graph for the past year" />
   </picture>
 </p>
+
+## Achievements
+
+<p align="center">
+  <img src="assets/trophies.svg" alt="GitHub trophies for commits, pull requests, repositories, languages and account age" />
+</p>

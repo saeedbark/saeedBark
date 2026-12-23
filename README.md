@@ -1,134 +1,118 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6ee7f7&height=200&section=header&text=Hi%20👋,%20I'm%20Saeed%20Bark&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Software%20Engineer%20🎓&descAlignY=55&descSize=18" alt="header" />
-</p>
+<h1 align="center">Saeed Bark</h1>
+
+<p align="center"><strong>Flutter Developer | AI Integration & ERP Systems</strong></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Flutter+Developer+%F0%9F%93%B1;Clean+Architecture+%26+Scalable+Apps;Flutter+%2B+AI+Integration+%7C+Supabase;Riverpod+%7C+Next.js+%7C+ERPNext;Building+Hadrami+AI+%26+its+open+dataset+%F0%9F%A7%A0" alt="Typing SVG" />
-</p>
-
-<p align="center">
-Master's Degree in Computer Science · 3+ years building production Flutter apps<br>
-Shipped 4 apps to Google Play & the App Store · Flutter + AI integration + Supabase 🚀
+I build Flutter apps for Android, iOS and web, connect them to ERP systems, and add AI features.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=saeedbark&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  <a href="https://www.linkedin.com/in/saeed-bark-5a2853260/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://saeedbark-profile-gemini-forge.saeedbark96.workers.dev/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=flat&logo=cloudflareworkers&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://saeedbark-profile-gemini-forge.saeedbark96.workers.dev/Saeed_Bark_CV.pdf" target="_blank"><img src="https://img.shields.io/badge/Resume-CV-red?style=flat&logo=readdotcv&logoColor=white" alt="Resume" /></a>
-</p>
-
-<br>
-
-## 👨‍💻 About Me
-
-<img align="right" width="260" src="https://4foxsolutions.com/uploads/services/Mobile-app-development.gif" alt="mobile dev" />
-
-- 📱 Flutter Developer: Android, iOS & Web, Clean Architecture, Riverpod, performance tuning
-- 🤖 AI integration: LLM APIs (Gemini, OpenAI), RAG, embeddings, MCP
-- 🗄️ Supabase backends: PostgreSQL, Auth, Row Level Security, Edge Functions
-- 📦 ERP & backend: ERPNext / Frappe, FastAPI, Node.js, Firebase
-- 🌐 Web: Next.js, React, Expo, Turborepo
-- 🚢 CI/CD with GitHub Actions: builds, tests and store releases
-- 🎓 Master's Degree in Computer Science, University of Nouakchott
-
-<br clear="right"/>
-
----
-
-### 🌐 Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/saeed-bark-5a2853260/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" alt="linkedin" />
-  </a>
-</p>
-
-📁 **Portfolio:** [saeedbark-profile](https://saeedbark-profile-gemini-forge.saeedbark96.workers.dev/)  
-📧 **Email:** [saeedbark96@gmail.com](mailto:saeedbark96@gmail.com)  
-📍 **Location:** Nouakchott, Mauritania
-
----
-
-### 🛠️ Tech Stack
-
-**📱 Mobile**
-
-<p>
-  <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" width="40" alt="flutter" />
-  <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" width="40" alt="dart" />
-  <img src="https://reactnative.dev/img/header_logo.svg" width="40" alt="react native" />
-  <img src="https://cdn.worldvectorlogo.com/logos/expo-1.svg" width="40" alt="expo" />
-</p>
-
-**🌐 Web**
-
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" alt="react" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" width="40" alt="nextjs" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" alt="javascript" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" alt="typescript" />
-</p>
-
-**⚙️ Backend & Systems**
-
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" alt="python" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" alt="nodejs" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="40" alt="supabase" />
-  <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40" alt="firebase" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="40" alt="fastapi" />
-</p>
-
-**🧠 Data & NLP**
-
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" alt="python" />
-</p>
-
-**🗄️ Database**
-
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" alt="postgresql" />
-</p>
-
-**🧰 Tools**
-
-<p>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" alt="git" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="40" alt="github actions" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" alt="docker" />
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40" alt="figma" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saeedbark&theme=tokyonight" alt="github stats" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saeedbark&theme=tokyonight" alt="top languages by commit" />
+Apps published on Google Play and the App Store<br>
+Open to remote full-time, part-time and freelance work (UTC+0)
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=saeedbark&theme=tokyonight" alt="streak stats" />
+  <a href="https://saeedbark-profile-gemini-forge.saeedbark96.workers.dev/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/saeed-bark-5a2853260/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:saeedbark96@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://saeedbark-profile-gemini-forge.saeedbark96.workers.dev/Saeed_Bark_CV.pdf">Resume</a>
 </p>
 
----
+## Featured Projects
 
-### 📈 Contribution Activity
+### Mouyassir ERP
+
+A mobile ERP with 20+ modules, including Sales, POS, Inventory, Payments, Accounting and Reports.
+
+**Stack:** Flutter, Riverpod, ERPNext/Frappe, Supabase, Firebase<br>
+**Links:** [Google Play](https://play.google.com/store/apps/details?id=com.softwaresavants.mouyassir) · [App Store](https://apps.apple.com/mr/app/mouyassir/id6759734497)
+
+### Hadrami AI
+
+A dictionary, translator and assistant for Hadrami Arabic, with answers grounded in a lexicon through RAG.
+
+**Stack:** Flutter, FastAPI, Gemini API, RAG<br>
+**Links:** [Live demo](https://hadrami-ai-lr7j.vercel.app/)
+
+### Moosyl Flutter SDK
+
+An open-source package that adds Bankily, Sedad and Masrivi payments in Mauritania to Flutter apps.
+
+**Stack:** Flutter, Dart<br>
+**Links:** [pub.dev](https://pub.dev/packages/moosyl_flutter)
+
+### Montaji
+
+An Arabic-first video editor that runs in the browser, with an MCP server that gives AI agents 30+ editing tools.
+
+**Stack:** JavaScript, Node.js, MCP<br>
+**Links:** [GitHub](https://github.com/saeedbark/montaji)
+
+## About Me
+
+- 3+ years building production Flutter apps, with Clean Architecture, Riverpod and Bloc
+- AI features with the Gemini and OpenAI APIs, RAG, embeddings and MCP
+- Supabase backends: PostgreSQL, Auth, Row Level Security and Edge Functions
+- Master's Degree in Computer Science
+- Based in Nouakchott, Mauritania. I speak Arabic (native), English and French
+
+## Tech Stack
+
+**Mobile**
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-0E5A8A?style=flat-square" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0E5A8A?style=flat-square" alt="Dart" />
+  <img src="https://img.shields.io/badge/Riverpod-0E5A8A?style=flat-square" alt="Riverpod" />
+  <img src="https://img.shields.io/badge/Bloc-0E5A8A?style=flat-square" alt="Bloc" />
+  <img src="https://img.shields.io/badge/React%20Native-0E5A8A?style=flat-square" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-0E5A8A?style=flat-square" alt="Expo" />
+</p>
+
+**AI**
+
+<p>
+  <img src="https://img.shields.io/badge/Gemini-0E5A8A?style=flat-square" alt="Gemini" />
+  <img src="https://img.shields.io/badge/OpenAI-0E5A8A?style=flat-square" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/RAG-0E5A8A?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Embeddings-0E5A8A?style=flat-square" alt="Embeddings" />
+  <img src="https://img.shields.io/badge/MCP-0E5A8A?style=flat-square" alt="MCP" />
+</p>
+
+**Backend**
+
+<p>
+  <img src="https://img.shields.io/badge/Supabase-0E5A8A?style=flat-square" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0E5A8A?style=flat-square" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Firebase-0E5A8A?style=flat-square" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Python-0E5A8A?style=flat-square" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-0E5A8A?style=flat-square" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-0E5A8A?style=flat-square" alt="Node.js" />
+  <img src="https://img.shields.io/badge/ERPNext%20%2F%20Frappe-0E5A8A?style=flat-square" alt="ERPNext / Frappe" />
+</p>
+
+**Web**
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-0E5A8A?style=flat-square" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-0E5A8A?style=flat-square" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-0E5A8A?style=flat-square" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0E5A8A?style=flat-square" alt="JavaScript" />
+</p>
+
+**DevOps**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-0E5A8A?style=flat-square" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-0E5A8A?style=flat-square" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Docker-0E5A8A?style=flat-square" alt="Docker" />
+</p>
+
+## Contribution Activity
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saeedbark/saeedBark/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/saeedbark/saeedBark/output/github-contribution-grid-snake.svg" alt="snake animation" />
+    <img src="https://raw.githubusercontent.com/saeedbark/saeedBark/output/github-contribution-grid-snake.svg" alt="Animated snake moving across Saeed Bark's GitHub contribution graph for the past year" />
   </picture>
-</p>
-
----
-
-### 🏆 Achievements
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=saeedbark&theme=tokyonight&column=7&margin-w=15&margin-h=15" alt="trophies" />
 </p>

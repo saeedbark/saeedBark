@@ -154,41 +154,32 @@ def typing(lines, x0, y0, cw, total):
 
 
 def header():
+    """A 3D contribution grid whose raised cells spell SB."""
     w, h = 720, 280
-    c = Cam(576, 134, lambda t: (-20 + 24 * S(t), 9 + 5 * S(t, .25)), lambda t: 5 * S(2 * t), dur=12)
-    ring = Cam(576, 138, lambda t: (0, -16), n=48, dur=16, d=520)
-    back, front = [], []
-    items = [("flutter", "#54c5f8"), ("supabase", "#3ecf8e"), ("googlegemini", "#a99bff"),
-             ("python", "#ffd43b"), ("modelcontextprotocol", "#ffffff"), ("react", "#61dafb")]
-    for i, (n, col) in enumerate(items):
-        ph = i / len(items)
-        pos = lambda t, ph=ph: (104 * cos(2 * pi * (t + ph)), 6 * S(2 * t, ph), 104 * sin(2 * pi * (t + ph)))
-        near = lambda t, ph=ph: sin(2 * pi * (t + ph)) > 0
-        tile = f'<rect x="-17" y="-17" width="34" height="34" rx="10" fill="#0a2742" stroke="{col}" stroke-opacity=".7" stroke-width="1.5"/>' + icon(n, col, 19)
-        front.append(ring.sprite(pos, tile, more=ring.show(near)))
-        back.append(ring.sprite(pos, f'<g opacity=".6">{tile}</g>', more=ring.show(lambda t, near=near: not near(t))))
-    orbit = [(104 * cos(2 * pi * i / 40), 0, 104 * sin(2 * pi * i / 40)) for i in range(41)]
-    pt = lambda p: " ".join(f(v) for v in ring.full(p, 0)[:2])
-    arc = lambda lo, hi, op: f'<polyline points="{" ".join(pt(p) for p in orbit[lo:hi])}" fill="none" stroke="#8fdcff" stroke-opacity="{op}" stroke-width="1.2" stroke-dasharray="3 5"/>'
-    pw, ph_ = 92, 176
-    o = slab(c, -pw / 2, -ph_ / 2, pw, ph_, 15, 3, 13, "#7fa6c4", "#c9dcea")
-    o.append(c.poly(rrect(-pw / 2 + 2, -ph_ / 2 + 2, pw - 4, ph_ - 4, 13, 5), 'fill="#071a2c"'))
-    o.append(c.poly(rrect(-pw / 2 + 6, -ph_ / 2 + 7, pw - 12, ph_ - 14, 9, 5), 'fill="#0f3558"'))
-    o.append(c.poly(rrect(-13, -ph_ / 2 + 11, 26, 5, 2.5, 6, 2), 'fill="#071a2c"'))
-    o.append(c.poly(rrect(-34, -64, 42, 6, 3, 6, 2), 'fill="#e8f6ff"'))
-    for i in range(3):
-        o.append(c.poly(rrect(-34, 22 + i * 17, 11, 11, 3, 6, 2), f'fill="{("#54c5f8", "#ffd166", "#7ee0b5")[i]}"'))
-        o.append(c.poly(rrect(-18, 25 + i * 17, (46, 36, 42)[i], 5, 2.5, 6, 2), 'fill="#4f86ad"'))
-    o.append(c.poly(rrect(-46, -46, 78, 54, 7, 26), 'fill="#04101c" fill-opacity=".28"'))
-    o.append(c.poly(rrect(-50, -50, 78, 54, 7, 40), 'fill="#fff"'))
-    for i, b in enumerate((14, 22, 18, 30, 36)):
-        bar = lambda t, i=i, b=b: rrect(-43 + i * 13, -2 - b * (.8 + .2 * S(t, i * .13)), 9, b * (.8 + .2 * S(t, i * .13)), 0, 42)
-        o.append(c.poly(bar, f'fill="{"#0e75b6" if i < 4 else "#22c1dc"}"'))
-    clips, line = typing(["Flutter apps for Android, iOS, web", "ERP systems on ERPNext and Frappe", "AI features with RAG and MCP"], 38, 158, 11.6, 13.5)
-    body = (sparks(w, h, 3) + waves(w, h, "#6ee7f7") +
-            f'<text x="36" y="110" font-family="{SANS}" font-size="50" font-weight="700" fill="#fff">Saeed Bark</text>{line}\n' +
-            arc(20, 41, .3) + "\n".join(back) + "\n".join(o) + arc(0, 21, .55) + "\n".join(front))
-    save("header.svg", w, h, ((0, "#08213a"), (.55, "#0c4f80"), (1, "#1286b5")), body, "Saeed Bark", clips)
+    c = Cam(574, 128, lambda t: (-20, -50), n=24, dur=9, d=900)
+    font = {"S": ("01111", "10000", "10000", "01110", "00001", "00001", "11110"),
+            "B": ("11110", "10001", "10001", "11110", "10001", "10001", "11110")}
+    rows, cols, step, size = 9, 13, 18, 15
+    lit = {(r + 1, q + 1 + 6 * k) for k, ch in enumerate("SB") for r, line in enumerate(font[ch]) for q, v in enumerate(line) if v == "1"}
+    still = lambda pts, attr: f'<polygon {attr} points="{" ".join(f(v) for p in pts for v in c.full(p, 0)[:2])}"/>'
+    o = []
+    for r in range(rows):
+        for q in range(cols):
+            x0, z0 = (q - cols / 2) * step, (r - rows / 2) * step
+            x1, z1 = x0 + size, z0 + size
+            if (r, q) in lit:
+                top = lambda t, r=r, q=q: -(15 + 9 * S(t, -(q + r * .6) / 15))
+                face, side, end = [("#56e36f", "#2ea043", "#1f7a34"), ("#3fd45c", "#279a3d", "#1a6e2e"), ("#7af08d", "#38b850", "#258a3c")][(r * 5 + q * 3) % 3]
+                o.append(c.poly(lambda t: [(x0, top(t), z1), (x1, top(t), z1), (x1, 0, z1), (x0, 0, z1)], f'fill="{side}"'))
+                o.append(c.poly(lambda t: [(x1, top(t), z1), (x1, top(t), z0), (x1, 0, z0), (x1, 0, z1)], f'fill="{end}"'))
+                o.append(c.poly(lambda t: [(x0, top(t), z0), (x1, top(t), z0), (x1, top(t), z1), (x0, top(t), z1)], f'fill="{face}"'))
+            else:
+                tone = "#1f5a4c" if (r * 7 + q * 11) % 9 == 0 else "#1b3d4b"
+                o.append(still([(x0, 0, z0), (x1, 0, z0), (x1, 0, z1), (x0, 0, z1)], f'fill="{tone}"'))
+    clips, line = typing(["Flutter apps for Android, iOS, web", "ERP systems on ERPNext and Frappe", "AI features with RAG and MCP"], 38, 158, 11.4, 13.5)
+    body = (sparks(w, h, 3) + waves(w, h, "#7af0c0") +
+            f'<text x="36" y="110" font-family="{SANS}" font-size="50" font-weight="700" fill="#fff">Saeed Bark</text>{line}\n' + "\n".join(o))
+    save("header.svg", w, h, ((0, "#0b1720"), (.6, "#0d2f3a"), (1, "#0f4f4c")), body, "Saeed Bark", clips)
 
 
 def banner(name, title, sub, stops, tint, scene, seed):

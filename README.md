@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Saeed Bark. Animated banner with a 3D phone and technology icons orbiting it" />
+  <img src="assets/header.svg" width="100%" alt="Saeed Bark. Animated 3D contribution grid with raised green cells spelling SB" />
 </p>
 
 <p align="center"><strong>Flutter Developer | AI Integration & ERP Systems</strong></p>

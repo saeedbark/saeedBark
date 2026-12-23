@@ -1,4 +1,6 @@
-<h1 align="center">Saeed Bark</h1>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Saeed Bark. Animated banner with a 3D phone showing a sales chart, a chat bubble and a list" />
+</p>
 
 <p align="center"><strong>Flutter Developer | AI Integration & ERP Systems</strong></p>
 

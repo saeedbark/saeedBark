@@ -36,13 +36,6 @@ A dictionary, translator and assistant for Hadrami Arabic, with answers grounded
 **Stack:** Flutter, FastAPI, Gemini API, RAG<br>
 **Links:** [Live demo](https://hadrami-ai-lr7j.vercel.app/)
 
-<h3><a href="https://pub.dev/packages/moosyl_flutter"><img src="assets/moosyl.svg" width="100%" alt="Moosyl Flutter SDK: a 3D payment card with a check mark" /></a></h3>
-
-An open-source package that adds Bankily, Sedad and Masrivi payments in Mauritania to Flutter apps.
-
-**Stack:** Flutter, Dart<br>
-**Links:** [pub.dev](https://pub.dev/packages/moosyl_flutter)
-
 <h3><a href="https://github.com/saeedbark/montaji"><img src="assets/montaji.svg" width="100%" alt="Montaji: a 3D video frame above an editing timeline" /></a></h3>
 
 An Arabic-first video editor that runs in the browser, with an MCP server that lets AI agents edit videos. My idea, product direction and testing; the code and design were built with Claude Code.

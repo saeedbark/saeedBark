@@ -222,20 +222,6 @@ def hadrami():
     banner("hadrami.svg", "Hadrami AI", "Dictionary, translator and assistant", ((0, "#4a1a0b"), (1, "#c2562a")), "#ffc39a", o, 7)
 
 
-def moosyl():
-    c = Cam(572, 82, lambda t: (-26 + 20 * S(t), 16 + 6 * S(t, .25)), lambda t: 4 * S(2 * t), dur=11, n=32)
-    o = slab(c, -52, -56, 144, 88, 11, -46, 6, "#0b5a4a", "#14967a")
-    o += slab(c, -78, -38, 144, 88, 11, 6, 6, "#b9d9cf", "#ffffff")
-    o.append(c.poly(rrect(-78, -24, 144, 15, 0, 7), 'fill="#0c3b33"'))
-    o.append(c.poly(rrect(-66, 2, 24, 17, 4, 8), 'fill="#ffd166"'))
-    for i in range(4):
-        o.append(c.poly(rrect(-66 + i * 23, 30, 17, 6, 3, 8, 2), 'fill="#8fb8ac"'))
-    pulse = lambda t: 1 + .07 * S(2 * t)
-    check = '<circle r="21" fill="#22c58b" stroke="#fff" stroke-width="3"/><path d="M-9 0l6 7 12-13" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>'
-    o.append(c.sprite((62, 38, 46), check, pulse))
-    banner("moosyl.svg", "Moosyl Flutter SDK", "Mobile payments for Mauritania", ((0, "#052e2a"), (1, "#0f8f78")), "#9af5dc", o, 11)
-
-
 def montaji():
     c = Cam(578, 76, lambda t: (-30 + 10 * S(t), -8), dur=12, n=32, d=760)
     gap = lambda t: .45 + .55 * wave01(t, -.25)
@@ -280,5 +266,5 @@ def stack():
 
 
 if __name__ == "__main__":
-    for scene in (header, mouyassir, hadrami, moosyl, montaji, stack):
+    for scene in (header, mouyassir, hadrami, montaji, stack):
         scene()
